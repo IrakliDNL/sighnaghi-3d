@@ -1,0 +1,1859 @@
+{
+ "intro": [
+  "ნამდვილია: გზები, შენობების კონტურები, წყალი, რელიეფი, მიწის ფერი, მაღალი ძაბვის ხაზები, რკინიგზა და სახელები. ისინი ღია რუკებიდან და თანამგზავრული სურათიდან მოდის. ცნობილი ადგილები ცალკე აიგო, ფოტოების მიხედვით.",
+  "მიახლოებულია: მიწის სიმაღლე (დაახლოებით 30-მეტრიანი გაზომვებიდან), ხრამების და კლდეების წვრილი ფორმა, შენობების სართულები, ფოტოებით აგებული შენობების სიმაღლე და უკანა მხარეები, გზის სიგანე, ტროტუარები, ხიდების და გზაგამტარების სიმაღლე, ეზოების საზღვრები და ხეების ზუსტი ადგილი.",
+  "გამოგონილია: ჩვეულებრივი სახლების ფერი, მასალა და ფანჯრები, ღობეები, სოფლის ბოძები, მანქანები, გამვლელები და ცხოველები. ადგილობრივს ჰგავს, მაგრამ კონკრეტულ სახლს ან ადამიანს არ იმეორებს.",
+  "ძველი სიღნაღის სახლებიც ასეა: ადგილი და კონტური ნამდვილია, აგური, კრამიტი, კარი და ხის აივანი კი ამ უბნის ტიპურ იერს იმეორებს და არა კონკრეტულ სახლს.",
+  "ფოტოს გარეშე აიგო ქიზიყის კარიბჭე, საბერეების, დიდი ქვაბების და ქოლაგირის გამოქვაბულები, ქილაკუპრას ტალახის ვულკანები, იორის რკინის ხიდი, გალავნის სამი კარი და რამდენიმე სოფლის ძეგლი. მათი ადგილი ნამდვილია, იერი კი მიახლოებული.",
+  "თამაშის რუკის მონაცემები აგებულია OpenStreetMap-ისა და Overture Maps-ის ღია მონაცემებზე და იმავე პირობით ვრცელდება: Open Database License (ODbL) 1.0."
+ ],
+ "groups": [
+  {
+   "title": "რუკა და მონაცემები",
+   "items": [
+    {
+     "name": "Overture Maps, გამოშვება 2026-12-16.0",
+     "author": "Overture Maps Foundation",
+     "link": "https://overturemaps.org",
+     "licence": "ODbL 1.0",
+     "changes": "შენობები, გზები, წყალი და მიწის ტიპები მოიჭრა მუნიციპალიტეტის საზღვარზე და გადავიდა მეტრებში. გზის ღერძები დაგლუვდა, შენობის კონტურები მართკუთხედებად დაიშალა",
+     "files": [
+      "data/p/*.bin",
+      "data/world.json",
+      "data/places.json"
+     ]
+    },
+    {
+     "name": "OpenStreetMap",
+     "author": "© OpenStreetMap-ის მონაწილეები",
+     "link": "https://www.openstreetmap.org/copyright",
+     "licence": "ODbL 1.0",
+     "changes": "გზების, სახელების და საჯარო ადგილების საწყისი წყარო. რამდენიმე სახელში მართლწერა გასწორდა",
+     "files": [
+      "data/p/*.bin",
+      "data/places.json",
+      "region.json"
+     ]
+    },
+    {
+     "name": "Global ML Building Footprints",
+     "author": "Microsoft",
+     "link": "https://github.com/microsoft/GlobalMLBuildingFootprints",
+     "licence": "ODbL 1.0",
+     "changes": "შენობების კონტურების დიდი ნაწილი, Overture Maps-იდან",
+     "files": [
+      "data/p/*.bin"
+     ]
+    },
+    {
+     "name": "გზების 54 მონაკვეთი",
+     "author": "TomTom",
+     "link": "https://overturemaps.org",
+     "licence": "ODbL 1.0",
+     "changes": "Overture Maps-იდან",
+     "files": [
+      "data/p/*.bin"
+     ]
+    },
+    {
+     "name": "ESA WorldCover",
+     "author": "© ESA WorldCover პროექტი, Copernicus Sentinel-ის შეცვლილი მონაცემებით",
+     "link": "https://esa-worldcover.org",
+     "licence": "CC BY 4.0",
+     "changes": "ტყის, ბუჩქნარის და მინდვრის საზღვრები გადავიდა 10-მეტრიან ბადეზე",
+     "files": [
+      "data/p/*.bin"
+     ]
+    },
+    {
+     "name": "Terrain Tiles",
+     "author": "Mapzen / Tilezen; SRTM და GMTED2010: U.S. Geological Survey; ETOPO1: NOAA",
+     "link": "https://registry.opendata.aws/terrain-tiles/",
+     "licence": "საჯარო მონაცემები, წყაროს მითითებით",
+     "changes": "სიმაღლეები გადავიდა 25-მეტრიან ბადეზე, ვაკეზე ხმაური მოშორდა",
+     "files": [
+      "data/p/*.bin",
+      "data/over.bin",
+      "data/far.bin",
+      "data/relief.jpg"
+     ]
+    },
+    {
+     "name": "ALOS World 3D 30 m (AW3D30)",
+     "author": "© JAXA (Japan Aerospace Exploration Agency); გავრცელება: OpenTopography",
+     "link": "https://www.eorc.jaxa.jp/ALOS/en/dataset/aw3d30/aw3d30_e.htm",
+     "licence": "თავისუფალი გამოყენება JAXA-ს მითითებით",
+     "changes": "სიმაღლეები შეერთდა Copernicus-ის მონაცემებთან, გასუფთავდა და გადავიდა 25-მეტრიან ბადეზე",
+     "files": [
+      "data/p/*.bin"
+     ]
+    },
+    {
+     "name": "Copernicus DEM GLO-30",
+     "author": "© DLR e.V. 2010–2014 და © Airbus Defence and Space GmbH 2014–2018, მოწოდებულია COPERNICUS-ის ფარგლებში ევროკავშირისა და ESA-ს მიერ; გავრცელება: OpenTopography",
+     "link": "https://dataspace.copernicus.eu/explore-data/data-collections/copernicus-contributing-missions/collections-description/COP-DEM",
+     "licence": "Copernicus DEM GLO-30-ის თავისუფალი ლიცენზია",
+     "changes": "სიმაღლეები შეერთდა ALOS-ის მონაცემებთან, გასუფთავდა და გადავიდა 25-მეტრიან ბადეზე",
+     "files": [
+      "data/p/*.bin"
+     ]
+    },
+    {
+     "name": "Sentinel-2, 2026 წლის 23 აგვისტო",
+     "author": "შეიცავს Copernicus Sentinel-ის შეცვლილ მონაცემებს (2026); გავრცელება: Element 84 Earth Search",
+     "link": "https://sentinels.copernicus.eu",
+     "licence": "Copernicus Sentinel-ის თავისუფალი და ღია პირობები",
+     "changes": "სამი ფერის არხი შეიკრიბა ერთ სურათად და მიწის ფერად გამოიყენება",
+     "files": [
+      "data/sat.jpg"
+     ]
+    },
+    {
+     "name": "მუნიციპალიტეტის საზღვარი",
+     "author": "საქართველოს 3D გაციფრულება",
+     "link": "https://sakartvelo-3d.higgsfield.app",
+     "licence": "პროექტის მონაწილეებისთვის",
+     "changes": "უცვლელი",
+     "files": [
+      "outline.geojson",
+      "data/world.json"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "ტექსტურები, Poly Haven",
+   "items": [
+    {
+     "name": "Brick Wall 003",
+     "author": "Rob Tuytel, Dimitrios Savva",
+     "link": "https://polyhaven.com/a/brick_wall_003",
+     "licence": "CC0 1.0",
+     "changes": "შემცირდა, ფერი გათანაბრდა და webp ფორმატში შეინახა",
+     "files": [
+      "tex/w_brick_wall_003.webp"
+     ]
+    },
+    {
+     "name": "Clay Roof Tiles 02",
+     "author": "Amal Kumar",
+     "link": "https://polyhaven.com/a/clay_roof_tiles_02",
+     "licence": "CC0 1.0",
+     "changes": "შემცირდა, ფერი გათანაბრდა და webp ფორმატში შეინახა",
+     "files": [
+      "tex/w_clay_roof_tiles_02.webp"
+     ]
+    },
+    {
+     "name": "Cobblestone Floor 08",
+     "author": "Rob Tuytel",
+     "link": "https://polyhaven.com/a/cobblestone_floor_08",
+     "licence": "CC0 1.0",
+     "changes": "შემცირდა, ფერი გათანაბრდა და webp ფორმატში შეინახა",
+     "files": [
+      "tex/w_cobblestone_floor_08.webp"
+     ]
+    },
+    {
+     "name": "Concrete Floor Worn 001",
+     "author": "Dimitrios Savva, Rico Cilliers",
+     "link": "https://polyhaven.com/a/concrete_floor_worn_001",
+     "licence": "CC0 1.0",
+     "changes": "შემცირდა, ფერი გათანაბრდა და webp ფორმატში შეინახა",
+     "files": [
+      "tex/g_concrete_floor_worn_001.webp",
+      "tex/w_concrete_floor_worn_001.webp"
+     ]
+    },
+    {
+     "name": "Corrugated Iron 02",
+     "author": "Jenelle van Heerden, Sergej Majboroda",
+     "link": "https://polyhaven.com/a/corrugated_iron_02",
+     "licence": "CC0 1.0",
+     "changes": "შემცირდა, ფერი გათანაბრდა და webp ფორმატში შეინახა",
+     "files": [
+      "tex/w_corrugated_iron_02.webp"
+     ]
+    },
+    {
+     "name": "Dry Mud Field 001",
+     "author": "Rob Tuytel, Rico Cilliers",
+     "link": "https://polyhaven.com/a/dry_mud_field_001",
+     "licence": "CC0 1.0",
+     "changes": "შემცირდა, ფერი გათანაბრდა და webp ფორმატში შეინახა",
+     "files": [
+      "tex/g_dry_mud_field_001.webp"
+     ]
+    },
+    {
+     "name": "Floor Pavement",
+     "author": "Dario Barresi, Charlotte Baglioni",
+     "link": "https://polyhaven.com/a/floor_pavement",
+     "licence": "CC0 1.0",
+     "changes": "შემცირდა, ფერი გათანაბრდა და webp ფორმატში შეინახა",
+     "files": [
+      "tex/w_floor_pavement.webp"
+     ]
+    },
+    {
+     "name": "Forest Leaves 02",
+     "author": "Rob Tuytel",
+     "link": "https://polyhaven.com/a/forest_leaves_02",
+     "licence": "CC0 1.0",
+     "changes": "შემცირდა, ფერი გათანაბრდა და webp ფორმატში შეინახა",
+     "files": [
+      "tex/g_forest_leaves_02.webp"
+     ]
+    },
+    {
+     "name": "Granite Tile 03",
+     "author": "Charlotte Baglioni",
+     "link": "https://polyhaven.com/a/granite_tile_03",
+     "licence": "CC0 1.0",
+     "changes": "შემცირდა, ფერი გათანაბრდა და webp ფორმატში შეინახა",
+     "files": [
+      "tex/w_granite_tile_03.webp"
+     ]
+    },
+    {
+     "name": "Gravel Road",
+     "author": "Amal Kumar",
+     "link": "https://polyhaven.com/a/gravel_road",
+     "licence": "CC0 1.0",
+     "changes": "შემცირდა, ფერი გათანაბრდა და webp ფორმატში შეინახა",
+     "files": [
+      "tex/g_gravel_road.webp",
+      "tex/n_gravel_road.webp"
+     ]
+    },
+    {
+     "name": "Large Red Bricks",
+     "author": "Rob Tuytel",
+     "link": "https://polyhaven.com/a/large_red_bricks",
+     "licence": "CC0 1.0",
+     "changes": "შემცირდა, ფერი გათანაბრდა და webp ფორმატში შეინახა",
+     "files": [
+      "tex/w_large_red_bricks.webp"
+     ]
+    },
+    {
+     "name": "Marble Cliff 02",
+     "author": "Amal Kumar",
+     "link": "https://polyhaven.com/a/marble_cliff_02",
+     "licence": "CC0 1.0",
+     "changes": "შემცირდა, ფერი გათანაბრდა და webp ფორმატში შეინახა",
+     "files": [
+      "tex/w_marble_cliff_02.webp"
+     ]
+    },
+    {
+     "name": "Mud Cracked Dry 03",
+     "author": "Dario Barresi, Dimitrios Savva",
+     "link": "https://polyhaven.com/a/mud_cracked_dry_03",
+     "licence": "CC0 1.0",
+     "changes": "შემცირდა, ფერი გათანაბრდა და webp ფორმატში შეინახა",
+     "files": [
+      "tex/g_mud_cracked_dry_03.webp"
+     ]
+    },
+    {
+     "name": "Old Stone Wall",
+     "author": "Charlotte Baglioni",
+     "link": "https://polyhaven.com/a/old_stone_wall",
+     "licence": "CC0 1.0",
+     "changes": "შემცირდა, ფერი გათანაბრდა და webp ფორმატში შეინახა",
+     "files": [
+      "tex/w_old_stone_wall.webp"
+     ]
+    },
+    {
+     "name": "Rock Face 03",
+     "author": "Dario Barresi, Rico Cilliers",
+     "link": "https://polyhaven.com/a/rock_face_03",
+     "licence": "CC0 1.0",
+     "changes": "შემცირდა, ფერი გათანაბრდა და webp ფორმატში შეინახა",
+     "files": [
+      "tex/g_rock_face_03.webp",
+      "tex/n_rock_face_03.webp"
+     ]
+    },
+    {
+     "name": "Rustic Stone Wall 02",
+     "author": "Amal Kumar",
+     "link": "https://polyhaven.com/a/rustic_stone_wall_02",
+     "licence": "CC0 1.0",
+     "changes": "შემცირდა, ფერი გათანაბრდა და webp ფორმატში შეინახა",
+     "files": [
+      "tex/w_rustic_stone_wall_02.webp"
+     ]
+    },
+    {
+     "name": "Sparse Grass",
+     "author": "Amal Kumar",
+     "link": "https://polyhaven.com/a/sparse_grass",
+     "licence": "CC0 1.0",
+     "changes": "შემცირდა, ფერი გათანაბრდა და webp ფორმატში შეინახა",
+     "files": [
+      "tex/g_sparse_grass.webp"
+     ]
+    },
+    {
+     "name": "Stony Dirt Path",
+     "author": "eye-candy.xyz",
+     "link": "https://polyhaven.com/a/stony_dirt_path",
+     "licence": "CC0 1.0",
+     "changes": "შემცირდა, ფერი გათანაბრდა და webp ფორმატში შეინახა",
+     "files": [
+      "tex/g_stony_dirt_path.webp",
+      "tex/n_stony_dirt_path.webp"
+     ]
+    },
+    {
+     "name": "Weathered Planks",
+     "author": "Dario Barresi, Dimitrios Savva",
+     "link": "https://polyhaven.com/a/weathered_planks",
+     "licence": "CC0 1.0",
+     "changes": "შემცირდა, ფერი გათანაბრდა და webp ფორმატში შეინახა",
+     "files": [
+      "tex/w_weathered_planks.webp"
+     ]
+    },
+    {
+     "name": "White Plaster Rough 01",
+     "author": "Rob Tuytel",
+     "link": "https://polyhaven.com/a/white_plaster_rough_01",
+     "licence": "CC0 1.0",
+     "changes": "შემცირდა, ფერი გათანაბრდა და webp ფორმატში შეინახა",
+     "files": [
+      "tex/w_white_plaster_rough_01.webp"
+     ]
+    },
+    {
+     "name": "Withered Grass",
+     "author": "Charlotte Baglioni",
+     "link": "https://polyhaven.com/a/withered_grass",
+     "licence": "CC0 1.0",
+     "changes": "შემცირდა, ფერი გათანაბრდა და webp ფორმატში შეინახა",
+     "files": [
+      "tex/g_withered_grass.webp",
+      "tex/n_withered_grass.webp"
+     ]
+    },
+    {
+     "name": "Worn Asphalt",
+     "author": "Amal Kumar",
+     "link": "https://polyhaven.com/a/worn_asphalt",
+     "licence": "CC0 1.0",
+     "changes": "შემცირდა, ფერი გათანაბრდა და webp ფორმატში შეინახა",
+     "files": [
+      "tex/g_worn_asphalt.webp",
+      "tex/n_worn_asphalt.webp"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "ხმები, Wikimedia Commons",
+   "items": [
+    {
+     "name": "Réveil des oiseaux",
+     "author": "Joseph Sardin",
+     "link": "https://commons.wikimedia.org/wiki/File:R%C3%A9veil_des_oiseaux.ogg",
+     "licence": "CC0 1.0",
+     "changes": "ამოიჭრა მოკლე ნაწილი, ხმაური შემცირდა და mp3 ფორმატში შეინახა",
+     "files": [
+      "snd/village.mp3"
+     ]
+    },
+    {
+     "name": "Forêt",
+     "author": "Joseph Sardin",
+     "link": "https://commons.wikimedia.org/wiki/File:For%C3%AAt_(Joseph_SARDIN).wav",
+     "licence": "CC0 1.0",
+     "changes": "ამოიჭრა მოკლე ნაწილი, ხმაური შემცირდა და mp3 ფორმატში შეინახა",
+     "files": [
+      "snd/forest.mp3"
+     ]
+    },
+    {
+     "name": "Nachtigall",
+     "author": "Membeth",
+     "link": "https://commons.wikimedia.org/wiki/File:Nachtigall.ogg",
+     "licence": "CC0 1.0",
+     "changes": "ამოიჭრა მოკლე ნაწილი, ხმაური შემცირდა და mp3 ფორმატში შეინახა",
+     "files": [
+      "snd/nightingale.mp3"
+     ]
+    },
+    {
+     "name": "Rooster crowing small",
+     "author": "Benchill",
+     "link": "https://commons.wikimedia.org/wiki/File:Rooster_crowing_small.ogv",
+     "licence": "საჯარო საკუთრება (Public domain)",
+     "changes": "ამოიჭრა მოკლე ნაწილი, ხმაური შემცირდა და mp3 ფორმატში შეინახა",
+     "files": [
+      "snd/rooster.mp3"
+     ]
+    },
+    {
+     "name": "Coq qui chante",
+     "author": "Denis Chardonnet",
+     "link": "https://commons.wikimedia.org/wiki/File:Coq_qui_chante_(DenisChardonnet).wav",
+     "licence": "CC0 1.0",
+     "changes": "ამოიჭრა მოკლე ნაწილი, ხმაური შემცირდა და mp3 ფორმატში შეინახა",
+     "files": [
+      "snd/rooster2.mp3"
+     ]
+    },
+    {
+     "name": "Chickens demanding food",
+     "author": "alys",
+     "link": "https://commons.wikimedia.org/wiki/File:Chickens_demanding_food.ogg",
+     "licence": "საჯარო საკუთრება (Public domain)",
+     "changes": "ამოიჭრა მოკლე ნაწილი, ხმაური შემცირდა და mp3 ფორმატში შეინახა",
+     "files": [
+      "snd/hens.mp3"
+     ]
+    },
+    {
+     "name": "Sheep bleating",
+     "author": "earthcalling",
+     "link": "https://commons.wikimedia.org/wiki/File:Sheep_bleating.ogg",
+     "licence": "საჯარო საკუთრება (Public domain)",
+     "changes": "ამოიჭრა მოკლე ნაწილი, ხმაური შემცირდა და mp3 ფორმატში შეინახა",
+     "files": [
+      "snd/sheep.mp3",
+      "snd/sheep2.mp3"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "პროგრამა და შრიფტი",
+   "items": [
+    {
+     "name": "three.js r188",
+     "author": "three.js-ის ავტორები",
+     "link": "https://threejs.org",
+     "licence": "MIT",
+     "changes": "უცვლელი",
+     "files": [
+      "lib/three.module.js",
+      "lib/three.core.js"
+     ]
+    },
+    {
+     "name": "Noto Sans Georgian",
+     "author": "The Noto Project Authors",
+     "link": "https://github.com/notofonts/georgian",
+     "licence": "SIL Open Font License 1.1",
+     "changes": "უცვლელი",
+     "files": [
+      "fonts/NotoSansGeorgian.ttf"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "ადამიანები, მანქანები და ცხოველები",
+   "items": [
+    {
+     "name": "MakeHuman: ადამიანის საბაზო მოდელი, ჩონჩხი და ფორმები",
+     "author": "MakeHuman-ის გუნდი: Data Collection AB, Joel Palmius, Jonas Hauquier",
+     "link": "https://github.com/makehumancommunity/makehuman",
+     "licence": "CC0 1.0",
+     "changes": "base.obj, default.mhskel, default_weights.mhw და ასაკის, სქესის და აღნაგობის ფორმები. ათ ადამიანად იქცა, შემცირდა დაახლოებით 2 700 და 190 სამკუთხედამდე, ტუჩები შეერთდა, ჩონჩხი 22 ძვლამდე გამარტივდა",
+     "files": [
+      "models/life.bin"
+     ]
+    },
+    {
+     "name": "MakeHuman system assets: ტანსაცმელი, ფეხსაცმელი, თმა, თვალები და კანი",
+     "author": "makehuman_system (MakeHuman-ის გუნდი)",
+     "link": "https://static.makehumancommunity.org/assets/assetpacks/makehuman_system_assets.html",
+     "licence": "CC0 1.0",
+     "changes": "male_casualsuit01, 04, 05, 06, male_elegantsuit01, female_casualsuit01, 02, female_elegantsuit01, shoes01, 03, 04, 05, 06, short02, short04, ponytail01, braid01, eyebrow001, low-poly, brown_eye და ღია კანის ხუთი სურათი. წარწერები და ლოგოები მოშორდა, ფერები შეიცვალა, სურათები შემცირდა და გაერთიანდა",
+     "files": [
+      "models/life.bin",
+      "models/tex.bin"
+     ]
+    },
+    {
+     "name": "ადამიანების მოძრაობა, კეპი, თავსაფარი, მწყემსის ნაბდის ქუდი და ჯოხი",
+     "author": "დაიწერა ამ პროექტისთვის Claude-ის დახმარებით",
+     "link": "",
+     "licence": "საკუთარი ნამუშევარი",
+     "changes": "",
+     "files": [
+      "models/life.bin"
+     ]
+    },
+    {
+     "name": "მანქანები, ავტობუსი, სატვირთო, ტრაქტორი და კომბაინი",
+     "author": "დაიწერა ამ პროექტისთვის Claude-ის დახმარებით",
+     "link": "",
+     "licence": "საკუთარი ნამუშევარი",
+     "changes": "ფორმა კოდით აიგო რეალური ზომებით. მარკის ნიშნები და ნომრები არ აქვს",
+     "files": [
+      "models/life.bin",
+      "models/tex.bin"
+     ]
+    },
+    {
+     "name": "ცხვარი, ძროხა, ცხენი, ძაღლი, ქათამი, ინდაური, ორბი, ყვავი და მერცხალი",
+     "author": "დაიწერა ამ პროექტისთვის Claude-ის დახმარებით",
+     "link": "",
+     "licence": "საკუთარი ნამუშევარი",
+     "changes": "ფორმა, ბეწვი, ბუმბული და მოძრაობა კოდით აიგო",
+     "files": [
+      "models/life.bin",
+      "models/tex.bin"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "ამ თამაშისთვის შეიქმნა",
+   "items": [
+    {
+     "name": "ცნობილი ადგილების მოდელები, ფანჯრები, კარები, სახურავების ნაწილი, აივნის ჩუქურთმა, ქვაფენილი, ფოთლები, ბალახი, ხეები, ველოსიპედი და თამაშის კოდი",
+     "author": "დაიწერა ამ პროექტისთვის Claude-ის დახმარებით",
+     "link": "",
+     "licence": "",
+     "changes": "",
+     "files": [
+      "js/landmarks/*.js",
+      "tex/o_*.webp",
+      "tex/l_*.webp",
+      "tex/grass.webp",
+      "tex/f_*.webp",
+      "tex/g_sett.webp",
+      "tex/n_sett.webp",
+      "tex/w_band.webp",
+      "tex/w_river.webp",
+      "js/*.js"
+     ]
+    },
+    {
+     "name": "ქარი, საბურავი, მდინარე, ჭრიჭინა, ძაღლის ყეფა, ბუ და ტოროლა",
+     "author": "გამოთვლილი ხმები, ჩანაწერი არ არის",
+     "link": "",
+     "licence": "",
+     "changes": "",
+     "files": [
+      "js/sound.js"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "ფოტოები, რომლებსაც ადგილებს ვადარებდით",
+   "items": [
+    {
+     "name": "Sighnaghi (9460989488)",
+     "author": "Andrzej Wójtowicz from Poznań, Poland",
+     "link": "https://commons.wikimedia.org/wiki/File:Sighnaghi_(9460989488).jpg",
+     "licence": "CC BY-SA 2.0",
+     "changes": "მხოლოდ ვუყურებდით, თამაშში მათი არცერთი ნაწილი არ არის",
+     "files": []
+    },
+    {
+     "name": "Sighnaghi 1, ArmAg (17)",
+     "author": "Armineaghayan",
+     "link": "https://commons.wikimedia.org/wiki/File:Sighnaghi_1,_ArmAg_(17).jpg",
+     "licence": "CC BY-SA 4.0",
+     "changes": "მხოლოდ ვუყურებდით, თამაშში მათი არცერთი ნაწილი არ არის",
+     "files": []
+    },
+    {
+     "name": "Sighnaghi, Georgia - panoramio (16)",
+     "author": "Daibo Taku",
+     "link": "https://commons.wikimedia.org/wiki/File:Sighnaghi,_Georgia_-_panoramio_(16).jpg",
+     "licence": "CC BY 3.0",
+     "changes": "მხოლოდ ვუყურებდით, თამაშში მათი არცერთი ნაწილი არ არის",
+     "files": []
+    },
+    {
+     "name": "Sighnaghi, Georgia - panoramio (36)",
+     "author": "Daibo Taku",
+     "link": "https://commons.wikimedia.org/wiki/File:Sighnaghi,_Georgia_-_panoramio_(36).jpg",
+     "licence": "CC BY 3.0",
+     "changes": "მხოლოდ ვუყურებდით, თამაშში მათი არცერთი ნაწილი არ არის",
+     "files": []
+    },
+    {
+     "name": "Signagi Municipality Administration 09.23",
+     "author": "This Photo was taken by Supanut Arunoprayote . Feel free to use any of my images, but please mention me as the author and may send me a message. (สามารถใช้ภาพได้อิสระ แต่กรุณาใส่เครดิตผู้ถ่ายและอาจส่ง ข้อความบอกกล่าวด้วย ) Please do not upload an updated image here without consultation with the Author. The author would like to make corrections only at his own source. This ensures that the changes are preserved. Please if you think that any changes should be required, please inform the author. Otherwise you can upload a new image with a new name. Please use one of the templates derivative or extract .",
+     "link": "https://commons.wikimedia.org/wiki/File:Signagi_Municipality_Administration_09.23.jpg",
+     "licence": "CC BY 4.0",
+     "changes": "მხოლოდ ვუყურებდით, თამაშში მათი არცერთი ნაწილი არ არის",
+     "files": []
+    },
+    {
+     "name": "A street in Sighnaghi, Georgia",
+     "author": "Kober",
+     "link": "https://commons.wikimedia.org/wiki/File:A_street_in_Sighnaghi,_Georgia.JPG",
+     "licence": "Public domain",
+     "changes": "მხოლოდ ვუყურებდით, თამაშში მათი არცერთი ნაწილი არ არის",
+     "files": []
+    },
+    {
+     "name": "Sighnaghi (1)",
+     "author": "Monika from Sochaczew near Warsaw, Poland",
+     "link": "https://commons.wikimedia.org/wiki/File:Sighnaghi_(1).jpg",
+     "licence": "CC BY 2.0",
+     "changes": "მხოლოდ ვუყურებდით, თამაშში მათი არცერთი ნაწილი არ არის",
+     "files": []
+    },
+    {
+     "name": "Sighnaghi (სიღნაღი)",
+     "author": "Lidia Ilona",
+     "link": "https://commons.wikimedia.org/wiki/File:Sighnaghi_(%E1%83%A1%E1%83%98%E1%83%A6%E1%83%9C%E1%83%90%E1%83%A6%E1%83%98).jpg",
+     "licence": "CC BY 2.0",
+     "changes": "მხოლოდ ვუყურებდით, თამაშში მათი არცერთი ნაწილი არ არის",
+     "files": []
+    },
+    {
+     "name": "Sighnaghi (სიღნაღი) (2)",
+     "author": "Lidia Ilona",
+     "link": "https://commons.wikimedia.org/wiki/File:Sighnaghi_(%E1%83%A1%E1%83%98%E1%83%A6%E1%83%9C%E1%83%90%E1%83%A6%E1%83%98)_(2).jpg",
+     "licence": "CC BY 2.0",
+     "changes": "მხოლოდ ვუყურებდით, თამაშში მათი არცერთი ნაწილი არ არის",
+     "files": []
+    },
+    {
+     "name": "Sighnaghi (სიღნაღი) (11)",
+     "author": "Lidia Ilona",
+     "link": "https://commons.wikimedia.org/wiki/File:Sighnaghi_(%E1%83%A1%E1%83%98%E1%83%A6%E1%83%9C%E1%83%90%E1%83%A6%E1%83%98)_(11).jpg",
+     "licence": "CC BY 2.0",
+     "changes": "მხოლოდ ვუყურებდით, თამაშში მათი არცერთი ნაწილი არ არის",
+     "files": []
+    },
+    {
+     "name": "Sighnaghi (სიღნაღი) (14)",
+     "author": "Nino Ozbetelashvili from Georgia",
+     "link": "https://commons.wikimedia.org/wiki/File:Sighnaghi_(%E1%83%A1%E1%83%98%E1%83%A6%E1%83%9C%E1%83%90%E1%83%A6%E1%83%98)_(14).jpg",
+     "licence": "CC BY 2.0",
+     "changes": "მხოლოდ ვუყურებდით, თამაშში მათი არცერთი ნაწილი არ არის",
+     "files": []
+    },
+    {
+     "name": "Kakheti (1)",
+     "author": "rugbyxm",
+     "link": "https://commons.wikimedia.org/wiki/File:Kakheti_(1).jpg",
+     "licence": "CC BY 2.0",
+     "changes": "მხოლოდ ვუყურებდით, თამაშში მათი არცერთი ნაწილი არ არის",
+     "files": []
+    },
+    {
+     "name": "Sighnaghi - Georgia",
+     "author": "BRUTE",
+     "link": "https://commons.wikimedia.org/wiki/File:Sighnaghi_-_Georgia.jpg",
+     "licence": "CC BY 2.0",
+     "changes": "მხოლოდ ვუყურებდით, თამაშში მათი არცერთი ნაწილი არ არის",
+     "files": []
+    },
+    {
+     "name": "Sighnaghi 1, ArmAg (10)",
+     "author": "Armineaghayan",
+     "link": "https://commons.wikimedia.org/wiki/File:Sighnaghi_1,_ArmAg_(10).jpg",
+     "licence": "CC BY-SA 4.0",
+     "changes": "მხოლოდ ვუყურებდით, თამაშში მათი არცერთი ნაწილი არ არის",
+     "files": []
+    },
+    {
+     "name": "Sighnaghi (244723177)",
+     "author": "Alexxx Malev",
+     "link": "https://commons.wikimedia.org/wiki/File:Sighnaghi_(244723177).jpeg",
+     "licence": "CC BY-SA 3.0",
+     "changes": "მხოლოდ ვუყურებდით, თამაშში მათი არცერთი ნაწილი არ არის",
+     "files": []
+    },
+    {
+     "name": "Sighnaghi (245124039)",
+     "author": "Alexxx Malev",
+     "link": "https://commons.wikimedia.org/wiki/File:Sighnaghi_(245124039).jpeg",
+     "licence": "CC BY-SA 3.0",
+     "changes": "მხოლოდ ვუყურებდით, თამაშში მათი არცერთი ნაწილი არ არის",
+     "files": []
+    },
+    {
+     "name": "A gate in the city wall of Sighnaghi 2023-08-09",
+     "author": "Alexey Komarov",
+     "link": "https://commons.wikimedia.org/wiki/File:A_gate_in_the_city_wall_of_Sighnaghi_2023-08-09.jpg",
+     "licence": "CC BY-SA 4.0",
+     "changes": "მხოლოდ ვუყურებდით, თამაშში მათი არცერთი ნაწილი არ არის",
+     "files": []
+    },
+    {
+     "name": "Sighnaghi street",
+     "author": "Nino Ozbetelashvili from Georgia",
+     "link": "https://commons.wikimedia.org/wiki/File:Sighnaghi_street.jpg",
+     "licence": "CC BY 2.0",
+     "changes": "მხოლოდ ვუყურებდით, თამაშში მათი არცერთი ნაწილი არ არის",
+     "files": []
+    },
+    {
+     "name": "Sighnaghi IMG 9062 1920",
+     "author": "Alexxx1979",
+     "link": "https://commons.wikimedia.org/wiki/File:Sighnaghi_IMG_9062_1920.jpg",
+     "licence": "CC BY-SA 4.0",
+     "changes": "მხოლოდ ვუყურებდით, თამაშში მათი არცერთი ნაწილი არ არის",
+     "files": []
+    },
+    {
+     "name": "Sighnaghi IMG 9072 1920",
+     "author": "Alexxx1979",
+     "link": "https://commons.wikimedia.org/wiki/File:Sighnaghi_IMG_9072_1920.jpg",
+     "licence": "CC BY-SA 4.0",
+     "changes": "მხოლოდ ვუყურებდით, თამაშში მათი არცერთი ნაწილი არ არის",
+     "files": []
+    },
+    {
+     "name": "Sighnaghi 1, ArmAg (11)",
+     "author": "Armineaghayan",
+     "link": "https://commons.wikimedia.org/wiki/File:Sighnaghi_1,_ArmAg_(11).jpg",
+     "licence": "CC BY-SA 4.0",
+     "changes": "მხოლოდ ვუყურებდით, თამაშში მათი არცერთი ნაწილი არ არის",
+     "files": []
+    },
+    {
+     "name": "Sighnaghi 1, ArmAg (31)",
+     "author": "Armineaghayan",
+     "link": "https://commons.wikimedia.org/wiki/File:Sighnaghi_1,_ArmAg_(31).jpg",
+     "licence": "CC BY-SA 4.0",
+     "changes": "მხოლოდ ვუყურებდით, თამაშში მათი არცერთი ნაწილი არ არის",
+     "files": []
+    },
+    {
+     "name": "Sighnaghi, Georgia - panoramio (18)",
+     "author": "Daibo Taku",
+     "link": "https://commons.wikimedia.org/wiki/File:Sighnaghi,_Georgia_-_panoramio_(18).jpg",
+     "licence": "CC BY 3.0",
+     "changes": "მხოლოდ ვუყურებდით, თამაშში მათი არცერთი ნაწილი არ არის",
+     "files": []
+    },
+    {
+     "name": "Sighnaghi, Georgia - panoramio (29)",
+     "author": "Daibo Taku",
+     "link": "https://commons.wikimedia.org/wiki/File:Sighnaghi,_Georgia_-_panoramio_(29).jpg",
+     "licence": "CC BY 3.0",
+     "changes": "მხოლოდ ვუყურებდით, თამაშში მათი არცერთი ნაწილი არ არის",
+     "files": []
+    },
+    {
+     "name": "Sighnaghi, Georgia - panoramio (34)",
+     "author": "Daibo Taku",
+     "link": "https://commons.wikimedia.org/wiki/File:Sighnaghi,_Georgia_-_panoramio_(34).jpg",
+     "licence": "CC BY 3.0",
+     "changes": "მხოლოდ ვუყურებდით, თამაშში მათი არცერთი ნაწილი არ არის",
+     "files": []
+    },
+    {
+     "name": "Sighnaghi, 9 April street 2023-08-09-1",
+     "author": "Alexey Komarov",
+     "link": "https://commons.wikimedia.org/wiki/File:Sighnaghi,_9_April_street_2023-08-09-1.jpg",
+     "licence": "CC BY-SA 4.0",
+     "changes": "მხოლოდ ვუყურებდით, თამაშში მათი არცერთი ნაწილი არ არის",
+     "files": []
+    },
+    {
+     "name": "Street in Sighnaghi",
+     "author": "kobi & yael from Israel",
+     "link": "https://commons.wikimedia.org/wiki/File:Street_in_Sighnaghi.jpg",
+     "licence": "CC BY-SA 2.0",
+     "changes": "მხოლოდ ვუყურებდით, თამაშში მათი არცერთი ნაწილი არ არის",
+     "files": []
+    },
+    {
+     "name": "Street in Signagi",
+     "author": "პაატა შ",
+     "link": "https://commons.wikimedia.org/wiki/File:Street_in_Signagi.JPG",
+     "licence": "CC BY-SA 3.0",
+     "changes": "მხოლოდ ვუყურებდით, თამაშში მათი არცერთი ნაწილი არ არის",
+     "files": []
+    },
+    {
+     "name": "Signagi. Baratashvili Street (2)",
+     "author": "travelgeorgia.ru",
+     "link": "https://commons.wikimedia.org/wiki/File:Signagi._Baratashvili_Street_(2).jpg",
+     "licence": "CC BY-SA 3.0",
+     "changes": "მხოლოდ ვუყურებდით, თამაშში მათი არცერთი ნაწილი არ არის",
+     "files": []
+    },
+    {
+     "name": "Streets of Sighnaghi 2023-08-09-1",
+     "author": "Alexey Komarov",
+     "link": "https://commons.wikimedia.org/wiki/File:Streets_of_Sighnaghi_2023-08-09-1.jpg",
+     "licence": "CC BY-SA 4.0",
+     "changes": "მხოლოდ ვუყურებდით, თამაშში მათი არცერთი ნაწილი არ არის",
+     "files": []
+    },
+    {
+     "name": "Walls in Sighnaghi.100 3042",
+     "author": "rugbyxm",
+     "link": "https://commons.wikimedia.org/wiki/File:Walls_in_Sighnaghi.100_3042.jpg",
+     "licence": "CC BY 2.0",
+     "changes": "მხოლოდ ვუყურებდით, თამაშში მათი არცერთი ნაწილი არ არის",
+     "files": []
+    },
+    {
+     "name": "Bodbe Monastery",
+     "author": "Kober",
+     "link": "https://commons.wikimedia.org/wiki/File:Bodbe_Monastery.JPG",
+     "licence": "Public domain",
+     "changes": "მხოლოდ ვუყურებდით, თამაშში მათი არცერთი ნაწილი არ არის",
+     "files": []
+    },
+    {
+     "name": "Bodbe 0001",
+     "author": "khalampre",
+     "link": "https://commons.wikimedia.org/wiki/File:Bodbe_0001.jpg",
+     "licence": "CC BY-SA 2.0",
+     "changes": "მხოლოდ ვუყურებდით, თამაშში მათი არცერთი ნაწილი არ არის",
+     "files": []
+    },
+    {
+     "name": "Bodbe springs",
+     "author": "rugbyxm",
+     "link": "https://commons.wikimedia.org/wiki/File:Bodbe_springs.jpg",
+     "licence": "CC BY 2.0",
+     "changes": "მხოლოდ ვუყურებდით, თამაშში მათი არცერთი ნაწილი არ არის",
+     "files": []
+    },
+    {
+     "name": "Bodbe - Signaghi (13932871743)",
+     "author": "Roberto Strauss from Frankfurt am Main, Deutschland",
+     "link": "https://commons.wikimedia.org/wiki/File:Bodbe_-_Signaghi_(13932871743).jpg",
+     "licence": "CC BY-SA 2.0",
+     "changes": "მხოლოდ ვუყურებდით, თამაშში მათი არცერთი ნაწილი არ არის",
+     "files": []
+    },
+    {
+     "name": "Bodbe Monastery, Sighnaghi 1, ArmAg (4)",
+     "author": "Armineaghayan",
+     "link": "https://commons.wikimedia.org/wiki/File:Bodbe_Monastery,_Sighnaghi_1,_ArmAg_(4).jpg",
+     "licence": "CC BY-SA 4.0",
+     "changes": "მხოლოდ ვუყურებდით, თამაშში მათი არცერთი ნაწილი არ არის",
+     "files": []
+    },
+    {
+     "name": "Bodbe Monastery, Sighnaghi 1, ArmAg (7)",
+     "author": "Armineaghayan",
+     "link": "https://commons.wikimedia.org/wiki/File:Bodbe_Monastery,_Sighnaghi_1,_ArmAg_(7).jpg",
+     "licence": "CC BY-SA 4.0",
+     "changes": "მხოლოდ ვუყურებდით, თამაშში მათი არცერთი ნაწილი არ არის",
+     "files": []
+    },
+    {
+     "name": "Bodbe Convent - Outside Sighnaghi - Georgia (18345175095)",
+     "author": "Adam Jones from Kelowna, BC, Canada",
+     "link": "https://commons.wikimedia.org/wiki/File:Bodbe_Convent_-_Outside_Sighnaghi_-_Georgia_(18345175095).jpg",
+     "licence": "CC BY-SA 2.0",
+     "changes": "მხოლოდ ვუყურებდით, თამაშში მათი არცერთი ნაწილი არ არის",
+     "files": []
+    },
+    {
+     "name": "Bodbe-08-Glockenturm-2019-gje",
+     "author": "Gerd Eichmann",
+     "link": "https://commons.wikimedia.org/wiki/File:Bodbe-08-Glockenturm-2019-gje.jpg",
+     "licence": "CC BY-SA 4.0",
+     "changes": "მხოლოდ ვუყურებდით, თამაშში მათი არცერთი ნაწილი არ არის",
+     "files": []
+    },
+    {
+     "name": "Bodbe-20-neue Kirche-2019-gje",
+     "author": "Gerd Eichmann",
+     "link": "https://commons.wikimedia.org/wiki/File:Bodbe-20-neue_Kirche-2019-gje.jpg",
+     "licence": "CC BY-SA 4.0",
+     "changes": "მხოლოდ ვუყურებდით, თამაშში მათი არცერთი ნაწილი არ არის",
+     "files": []
+    },
+    {
+     "name": "Bodbe Monastery 01",
+     "author": "Bernard Gagnon",
+     "link": "https://commons.wikimedia.org/wiki/File:Bodbe_Monastery_01.jpg",
+     "licence": "CC BY 4.0",
+     "changes": "მხოლოდ ვუყურებდით, თამაშში მათი არცერთი ნაწილი არ არის",
+     "files": []
+    },
+    {
+     "name": "Kloster Bodbe 01",
+     "author": "Giftzwerg 88",
+     "link": "https://commons.wikimedia.org/wiki/File:Kloster_Bodbe_01.jpg",
+     "licence": "CC BY-SA 4.0",
+     "changes": "მხოლოდ ვუყურებდით, თამაშში მათი არცერთი ნაწილი არ არის",
+     "files": []
+    },
+    {
+     "name": "Kloster Bodbe 11",
+     "author": "Giftzwerg 88",
+     "link": "https://commons.wikimedia.org/wiki/File:Kloster_Bodbe_11.jpg",
+     "licence": "CC BY-SA 4.0",
+     "changes": "მხოლოდ ვუყურებდით, თამაშში მათი არცერთი ნაწილი არ არის",
+     "files": []
+    },
+    {
+     "name": "Sighnaghi, Georgia - panoramio (2)",
+     "author": "Daibo Taku",
+     "link": "https://commons.wikimedia.org/wiki/File:Sighnaghi,_Georgia_-_panoramio_(2).jpg",
+     "licence": "CC BY 3.0",
+     "changes": "მხოლოდ ვუყურებდით, თამაშში მათი არცერთი ნაწილი არ არის",
+     "files": []
+    },
+    {
+     "name": "Sighnaghi, Georgia - panoramio (15)",
+     "author": "Daibo Taku",
+     "link": "https://commons.wikimedia.org/wiki/File:Sighnaghi,_Georgia_-_panoramio_(15).jpg",
+     "licence": "CC BY 3.0",
+     "changes": "მხოლოდ ვუყურებდით, თამაშში მათი არცერთი ნაწილი არ არის",
+     "files": []
+    },
+    {
+     "name": "St. George Church in St. Nino Monastery 2023-08-11",
+     "author": "Alexey Komarov",
+     "link": "https://commons.wikimedia.org/wiki/File:St._George_Church_in_St._Nino_Monastery_2023-08-11.jpg",
+     "licence": "CC BY-SA 4.0",
+     "changes": "მხოლოდ ვუყურებდით, თამაშში მათი არცერთი ნაწილი არ არის",
+     "files": []
+    },
+    {
+     "name": "M09 - Manastir Bodbe",
+     "author": "Misa.stefanovic.07",
+     "link": "https://commons.wikimedia.org/wiki/File:M09_-_Manastir_Bodbe.jpg",
+     "licence": "CC BY-SA 4.0",
+     "changes": "მხოლოდ ვუყურებდით, თამაშში მათი არცერთი ნაწილი არ არის",
+     "files": []
+    },
+    {
+     "name": "Sighnaghi fortress walls hugging small St. Stephens church",
+     "author": "Jon Gudorf Photography",
+     "link": "https://commons.wikimedia.org/wiki/File:Sighnaghi_fortress_walls_hugging_small_St._Stephens_church.jpg",
+     "licence": "CC BY-SA 2.0",
+     "changes": "მხოლოდ ვუყურებდით, თამაშში მათი არცერთი ნაწილი არ არის",
+     "files": []
+    },
+    {
+     "name": "Sighnaghi (Signagi)",
+     "author": "პაატა შ",
+     "link": "https://commons.wikimedia.org/wiki/File:Sighnaghi_(Signagi).JPG",
+     "licence": "CC BY-SA 3.0",
+     "changes": "მხოლოდ ვუყურებდით, თამაშში მათი არცერთი ნაწილი არ არის",
+     "files": []
+    },
+    {
+     "name": "Georgia 2011 258 (5681389708)",
+     "author": "Roberto Strauss from Frankfurt am Main, Deutschland",
+     "link": "https://commons.wikimedia.org/wiki/File:Georgia_2011_258_(5681389708).jpg",
+     "licence": "CC BY 2.0",
+     "changes": "მხოლოდ ვუყურებდით, თამაშში მათი არცერთი ნაწილი არ არის",
+     "files": []
+    },
+    {
+     "name": "Sighnaghi, Georgia — View to Sighnaghi",
+     "author": "Gill M L",
+     "link": "https://commons.wikimedia.org/wiki/File:Sighnaghi,_Georgia_%E2%80%94_View_to_Sighnaghi.jpg",
+     "licence": "CC BY-SA 2.0",
+     "changes": "მხოლოდ ვუყურებდით, თამაშში მათი არცერთი ნაწილი არ არის",
+     "files": []
+    },
+    {
+     "name": "Sighnaghi, Georgia Bebop Drone 2015-08-28T112007+0000 620FDE",
+     "author": "w0zny",
+     "link": "https://commons.wikimedia.org/wiki/File:Sighnaghi,_Georgia_Bebop_Drone_2015-08-28T112007%2B0000_620FDE.jpg",
+     "licence": "CC BY-SA 3.0",
+     "changes": "მხოლოდ ვუყურებდით, თამაშში მათი არცერთი ნაწილი არ არის",
+     "files": []
+    },
+    {
+     "name": "Sighnaghi, Georgia Bebop Drone 2015-08-28T112028+0000 620FDE",
+     "author": "w0zny",
+     "link": "https://commons.wikimedia.org/wiki/File:Sighnaghi,_Georgia_Bebop_Drone_2015-08-28T112028%2B0000_620FDE.jpg",
+     "licence": "CC BY-SA 3.0",
+     "changes": "მხოლოდ ვუყურებდით, თამაშში მათი არცერთი ნაწილი არ არის",
+     "files": []
+    },
+    {
+     "name": "Sighnaghi, Georgia Bebop Drone 2015-08-28T112048+0000 620FDE",
+     "author": "w0zny",
+     "link": "https://commons.wikimedia.org/wiki/File:Sighnaghi,_Georgia_Bebop_Drone_2015-08-28T112048%2B0000_620FDE.jpg",
+     "licence": "CC BY-SA 3.0",
+     "changes": "მხოლოდ ვუყურებდით, თამაშში მათი არცერთი ნაწილი არ არის",
+     "files": []
+    },
+    {
+     "name": "Sighnaghi (244950541)",
+     "author": "Alexxx Malev",
+     "link": "https://commons.wikimedia.org/wiki/File:Sighnaghi_(244950541).jpeg",
+     "licence": "CC BY-SA 3.0",
+     "changes": "მხოლოდ ვუყურებდით, თამაშში მათი არცერთი ნაწილი არ არის",
+     "files": []
+    },
+    {
+     "name": "19 cent. balconies in Sighnaghi, Georgia",
+     "author": "Kober",
+     "link": "https://commons.wikimedia.org/wiki/File:19_cent._balconies_in_Sighnaghi,_Georgia.JPG",
+     "licence": "Public domain",
+     "changes": "მხოლოდ ვუყურებდით, თამაშში მათი არცერთი ნაწილი არ არის",
+     "files": []
+    },
+    {
+     "name": "Old houses in Sighnaghi, Georgia",
+     "author": "Kober",
+     "link": "https://commons.wikimedia.org/wiki/File:Old_houses_in_Sighnaghi,_Georgia.JPG",
+     "licence": "Public domain",
+     "changes": "მხოლოდ ვუყურებდით, თამაშში მათი არცერთი ნაწილი არ არის",
+     "files": []
+    },
+    {
+     "name": "Gateway Georgia",
+     "author": "ritingon",
+     "link": "https://commons.wikimedia.org/wiki/File:Gateway_Georgia.jpg",
+     "licence": "CC BY 2.0",
+     "changes": "მხოლოდ ვუყურებდით, თამაშში მათი არცერთი ნაწილი არ არის",
+     "files": []
+    },
+    {
+     "name": "Balconcino Sighnaghi",
+     "author": "Lidia Ilona",
+     "link": "https://commons.wikimedia.org/wiki/File:Balconcino_Sighnaghi.jpg",
+     "licence": "CC BY 2.0",
+     "changes": "მხოლოდ ვუყურებდით, თამაშში მათი არცერთი ნაწილი არ არის",
+     "files": []
+    },
+    {
+     "name": "Sighnaghi (სიღნაღი) (4)",
+     "author": "Lidia Ilona",
+     "link": "https://commons.wikimedia.org/wiki/File:Sighnaghi_(%E1%83%A1%E1%83%98%E1%83%A6%E1%83%9C%E1%83%90%E1%83%A6%E1%83%98)_(4).jpg",
+     "licence": "CC BY 2.0",
+     "changes": "მხოლოდ ვუყურებდით, თამაშში მათი არცერთი ნაწილი არ არის",
+     "files": []
+    },
+    {
+     "name": "Sighnaghi (სიღნაღი) (6)",
+     "author": "Lidia Ilona",
+     "link": "https://commons.wikimedia.org/wiki/File:Sighnaghi_(%E1%83%A1%E1%83%98%E1%83%A6%E1%83%9C%E1%83%90%E1%83%A6%E1%83%98)_(6).jpg",
+     "licence": "CC BY 2.0",
+     "changes": "მხოლოდ ვუყურებდით, თამაშში მათი არცერთი ნაწილი არ არის",
+     "files": []
+    },
+    {
+     "name": "Sighnaghi (სიღნაღი) (8)",
+     "author": "Lidia Ilona",
+     "link": "https://commons.wikimedia.org/wiki/File:Sighnaghi_(%E1%83%A1%E1%83%98%E1%83%A6%E1%83%9C%E1%83%90%E1%83%A6%E1%83%98)_(8).jpg",
+     "licence": "CC BY 2.0",
+     "changes": "მხოლოდ ვუყურებდით, თამაშში მათი არცერთი ნაწილი არ არის",
+     "files": []
+    },
+    {
+     "name": "Sighnaghi (სიღნაღი) (13)",
+     "author": "Lidia Ilona",
+     "link": "https://commons.wikimedia.org/wiki/File:Sighnaghi_(%E1%83%A1%E1%83%98%E1%83%A6%E1%83%9C%E1%83%90%E1%83%A6%E1%83%98)_(13).jpg",
+     "licence": "CC BY 2.0",
+     "changes": "მხოლოდ ვუყურებდით, თამაშში მათი არცერთი ნაწილი არ არის",
+     "files": []
+    },
+    {
+     "name": "Sighnaghi 1, ArmAg (29)",
+     "author": "Armineaghayan",
+     "link": "https://commons.wikimedia.org/wiki/File:Sighnaghi_1,_ArmAg_(29).jpg",
+     "licence": "CC BY-SA 4.0",
+     "changes": "მხოლოდ ვუყურებდით, თამაშში მათი არცერთი ნაწილი არ არის",
+     "files": []
+    },
+    {
+     "name": "Sighnaghi 1, ArmAg (30)",
+     "author": "Armineaghayan",
+     "link": "https://commons.wikimedia.org/wiki/File:Sighnaghi_1,_ArmAg_(30).jpg",
+     "licence": "CC BY-SA 4.0",
+     "changes": "მხოლოდ ვუყურებდით, თამაშში მათი არცერთი ნაწილი არ არის",
+     "files": []
+    },
+    {
+     "name": "Sighnaghi Gebäude und Straßenansichten 03",
+     "author": "Giftzwerg 88",
+     "link": "https://commons.wikimedia.org/wiki/File:Sighnaghi_Geb%C3%A4ude_und_Stra%C3%9Fenansichten_03.jpg",
+     "licence": "CC BY-SA 4.0",
+     "changes": "მხოლოდ ვუყურებდით, თამაშში მათი არცერთი ნაწილი არ არის",
+     "files": []
+    },
+    {
+     "name": "A house in Sighnaghi 2023-08-09",
+     "author": "Alexey Komarov",
+     "link": "https://commons.wikimedia.org/wiki/File:A_house_in_Sighnaghi_2023-08-09.jpg",
+     "licence": "CC BY-SA 4.0",
+     "changes": "მხოლოდ ვუყურებდით, თამაშში მათი არცერთი ნაწილი არ არის",
+     "files": []
+    },
+    {
+     "name": "Sighnaghi hotel",
+     "author": "ben van der ploeg from devizes, uk",
+     "link": "https://commons.wikimedia.org/wiki/File:Sighnaghi_hotel.jpg",
+     "licence": "CC BY 2.0",
+     "changes": "მხოლოდ ვუყურებდით, თამაშში მათი არცერთი ნაწილი არ არის",
+     "files": []
+    },
+    {
+     "name": "Signagi. Old city wall",
+     "author": "travelgeorgia.ru",
+     "link": "https://commons.wikimedia.org/wiki/File:Signagi._Old_city_wall.jpg",
+     "licence": "CC BY-SA 3.0",
+     "changes": "მხოლოდ ვუყურებდით, თამაშში მათი არცერთი ნაწილი არ არის",
+     "files": []
+    },
+    {
+     "name": "Walls in Sighnaghi.100 3043",
+     "author": "rugbyxm",
+     "link": "https://commons.wikimedia.org/wiki/File:Walls_in_Sighnaghi.100_3043.jpg",
+     "licence": "CC BY 2.0",
+     "changes": "მხოლოდ ვუყურებდით, თამაშში მათი არცერთი ნაწილი არ არის",
+     "files": []
+    },
+    {
+     "name": "Walls in Sighnaghi.100 3033",
+     "author": "rugbyxm",
+     "link": "https://commons.wikimedia.org/wiki/File:Walls_in_Sighnaghi.100_3033.jpg",
+     "licence": "CC BY 2.0",
+     "changes": "მხოლოდ ვუყურებდით, თამაშში მათი არცერთი ნაწილი არ არის",
+     "files": []
+    },
+    {
+     "name": "Sighnaghi IMG 9099 1920",
+     "author": "Alexxx1979",
+     "link": "https://commons.wikimedia.org/wiki/File:Sighnaghi_IMG_9099_1920.jpg",
+     "licence": "CC BY-SA 4.0",
+     "changes": "მხოლოდ ვუყურებდით, თამაშში მათი არცერთი ნაწილი არ არის",
+     "files": []
+    },
+    {
+     "name": "Sighnaghi, Georgia - panoramio (26)",
+     "author": "Daibo Taku",
+     "link": "https://commons.wikimedia.org/wiki/File:Sighnaghi,_Georgia_-_panoramio_(26).jpg",
+     "licence": "CC BY 3.0",
+     "changes": "მხოლოდ ვუყურებდით, თამაშში მათი არცერთი ნაწილი არ არის",
+     "files": []
+    },
+    {
+     "name": "სიღნაღის ციხე-გალავანი",
+     "author": "Kakhi Kuloshvili",
+     "link": "https://commons.wikimedia.org/wiki/File:%E1%83%A1%E1%83%98%E1%83%A6%E1%83%9C%E1%83%90%E1%83%A6%E1%83%98%E1%83%A1_%E1%83%AA%E1%83%98%E1%83%AE%E1%83%94-%E1%83%92%E1%83%90%E1%83%9A%E1%83%90%E1%83%95%E1%83%90%E1%83%9C%E1%83%98.jpg",
+     "licence": "CC BY-SA 4.0",
+     "changes": "მხოლოდ ვუყურებდით, თამაშში მათი არცერთი ნაწილი არ არის",
+     "files": []
+    },
+    {
+     "name": "წმინდა სტეფანეს ეკლესია (სიღნაღი)",
+     "author": "Kakhi Kuloshvili",
+     "link": "https://commons.wikimedia.org/wiki/File:%E1%83%AC%E1%83%9B%E1%83%98%E1%83%9C%E1%83%93%E1%83%90_%E1%83%A1%E1%83%A2%E1%83%94%E1%83%A4%E1%83%90%E1%83%9C%E1%83%94%E1%83%A1_%E1%83%94%E1%83%99%E1%83%9A%E1%83%94%E1%83%A1%E1%83%98%E1%83%90_(%E1%83%A1%E1%83%98%E1%83%A6%E1%83%9C%E1%83%90%E1%83%A6%E1%83%98).jpg",
+     "licence": "CC BY-SA 4.0",
+     "changes": "მხოლოდ ვუყურებდით, თამაშში მათი არცერთი ნაწილი არ არის",
+     "files": []
+    },
+    {
+     "name": "წმინდა სტეფანეს ეკლესია (სიღნაღის გალავნის ყველაზე დიდ კოშკში)",
+     "author": "Kakhi Kuloshvili",
+     "link": "https://commons.wikimedia.org/wiki/File:%E1%83%AC%E1%83%9B%E1%83%98%E1%83%9C%E1%83%93%E1%83%90_%E1%83%A1%E1%83%A2%E1%83%94%E1%83%A4%E1%83%90%E1%83%9C%E1%83%94%E1%83%A1_%E1%83%94%E1%83%99%E1%83%9A%E1%83%94%E1%83%A1%E1%83%98%E1%83%90_(%E1%83%A1%E1%83%98%E1%83%A6%E1%83%9C%E1%83%90%E1%83%A6%E1%83%98%E1%83%A1_%E1%83%92%E1%83%90%E1%83%9A%E1%83%90%E1%83%95%E1%83%9C%E1%83%98%E1%83%A1_%E1%83%A7%E1%83%95%E1%83%94%E1%83%9A%E1%83%90%E1%83%96%E1%83%94_%E1%83%93%E1%83%98%E1%83%93_%E1%83%99%E1%83%9D%E1%83%A8%E1%83%99%E1%83%A8%E1%83%98).jpg",
+     "licence": "CC BY-SA 4.0",
+     "changes": "მხოლოდ ვუყურებდით, თამაშში მათი არცერთი ნაწილი არ არის",
+     "files": []
+    },
+    {
+     "name": "ქალაქ სიღნაღის ციხე-გალავანი",
+     "author": "Shogiradze",
+     "link": "https://commons.wikimedia.org/wiki/File:%E1%83%A5%E1%83%90%E1%83%9A%E1%83%90%E1%83%A5_%E1%83%A1%E1%83%98%E1%83%A6%E1%83%9C%E1%83%90%E1%83%A6%E1%83%98%E1%83%A1_%E1%83%AA%E1%83%98%E1%83%AE%E1%83%94-%E1%83%92%E1%83%90%E1%83%9A%E1%83%90%E1%83%95%E1%83%90%E1%83%9C%E1%83%98.jpg",
+     "licence": "CC BY-SA 4.0",
+     "changes": "მხოლოდ ვუყურებდით, თამაშში მათი არცერთი ნაწილი არ არის",
+     "files": []
+    },
+    {
+     "name": "Ციხე-გალავანი",
+     "author": "Lasha ge",
+     "link": "https://commons.wikimedia.org/wiki/File:%E1%B2%AA%E1%83%98%E1%83%AE%E1%83%94-%E1%83%92%E1%83%90%E1%83%9A%E1%83%90%E1%83%95%E1%83%90%E1%83%9C%E1%83%98.jpg",
+     "licence": "CC BY-SA 4.0",
+     "changes": "მხოლოდ ვუყურებდით, თამაშში მათი არცერთი ნაწილი არ არის",
+     "files": []
+    },
+    {
+     "name": "Sighnaghi-02-Platz-2019-gje",
+     "author": "Gerd Eichmann",
+     "link": "https://commons.wikimedia.org/wiki/File:Sighnaghi-02-Platz-2019-gje.jpg",
+     "licence": "CC BY-SA 4.0",
+     "changes": "მხოლოდ ვუყურებდით, თამაშში მათი არცერთი ნაწილი არ არის",
+     "files": []
+    },
+    {
+     "name": "Sighnaghi-08-Theater-2019-gje",
+     "author": "Gerd Eichmann",
+     "link": "https://commons.wikimedia.org/wiki/File:Sighnaghi-08-Theater-2019-gje.jpg",
+     "licence": "CC BY-SA 4.0",
+     "changes": "მხოლოდ ვუყურებდით, თამაშში მათი არცერთი ნაწილი არ არის",
+     "files": []
+    },
+    {
+     "name": "სიღნაღის ციხე-გალავნის ერთ-ერთი კოშკი საქართველოს დროშით",
+     "author": "Natia an",
+     "link": "https://commons.wikimedia.org/wiki/File:%E1%83%A1%E1%83%98%E1%83%A6%E1%83%9C%E1%83%90%E1%83%A6%E1%83%98%E1%83%A1_%E1%83%AA%E1%83%98%E1%83%AE%E1%83%94-%E1%83%92%E1%83%90%E1%83%9A%E1%83%90%E1%83%95%E1%83%9C%E1%83%98%E1%83%A1_%E1%83%94%E1%83%A0%E1%83%97-%E1%83%94%E1%83%A0%E1%83%97%E1%83%98_%E1%83%99%E1%83%9D%E1%83%A8%E1%83%99%E1%83%98_%E1%83%A1%E1%83%90%E1%83%A5%E1%83%90%E1%83%A0%E1%83%97%E1%83%95%E1%83%94%E1%83%9A%E1%83%9D%E1%83%A1_%E1%83%93%E1%83%A0%E1%83%9D%E1%83%A8%E1%83%98%E1%83%97.jpg",
+     "licence": "CC BY-SA 4.0",
+     "changes": "მხოლოდ ვუყურებდით, თამაშში მათი არცერთი ნაწილი არ არის",
+     "files": []
+    },
+    {
+     "name": "Detail of World War Two Memorial, Sighnaghi, Georgia",
+     "author": "Adam Jones from Kelowna, BC, Canada",
+     "link": "https://commons.wikimedia.org/wiki/File:Detail_of_World_War_Two_Memorial,_Sighnaghi,_Georgia.jpg",
+     "licence": "CC BY-SA 2.0",
+     "changes": "მხოლოდ ვუყურებდით, თამაშში მათი არცერთი ნაწილი არ არის",
+     "files": []
+    },
+    {
+     "name": "Sighnaghi 1, ArmAg (20)",
+     "author": "Armineaghayan",
+     "link": "https://commons.wikimedia.org/wiki/File:Sighnaghi_1,_ArmAg_(20).jpg",
+     "licence": "CC BY-SA 4.0",
+     "changes": "მხოლოდ ვუყურებდით, თამაშში მათი არცერთი ნაწილი არ არის",
+     "files": []
+    },
+    {
+     "name": "Detail of World War Two Memorial - Sighnaghi - Georgia - 02 (18125672900)",
+     "author": "Adam Jones from Kelowna, BC, Canada",
+     "link": "https://commons.wikimedia.org/wiki/File:Detail_of_World_War_Two_Memorial_-_Sighnaghi_-_Georgia_-_02_(18125672900).jpg",
+     "licence": "CC BY-SA 2.0",
+     "changes": "მხოლოდ ვუყურებდით, თამაშში მათი არცერთი ნაწილი არ არის",
+     "files": []
+    },
+    {
+     "name": "Sighnaghi Gebäude und Straßenansichten 15",
+     "author": "Giftzwerg 88",
+     "link": "https://commons.wikimedia.org/wiki/File:Sighnaghi_Geb%C3%A4ude_und_Stra%C3%9Fenansichten_15.jpg",
+     "licence": "CC BY-SA 4.0",
+     "changes": "მხოლოდ ვუყურებდით, თამაშში მათი არცერთი ნაწილი არ არის",
+     "files": []
+    },
+    {
+     "name": "Sighnaghi Gebäude und Straßenansichten 14",
+     "author": "Giftzwerg 88",
+     "link": "https://commons.wikimedia.org/wiki/File:Sighnaghi_Geb%C3%A4ude_und_Stra%C3%9Fenansichten_14.jpg",
+     "licence": "CC BY-SA 4.0",
+     "changes": "მხოლოდ ვუყურებდით, თამაშში მათი არცერთი ნაწილი არ არის",
+     "files": []
+    },
+    {
+     "name": "Sighnaghi Gebäude und Straßenansichten 16",
+     "author": "Giftzwerg 88",
+     "link": "https://commons.wikimedia.org/wiki/File:Sighnaghi_Geb%C3%A4ude_und_Stra%C3%9Fenansichten_16.jpg",
+     "licence": "CC BY-SA 4.0",
+     "changes": "მხოლოდ ვუყურებდით, თამაშში მათი არცერთი ნაწილი არ არის",
+     "files": []
+    },
+    {
+     "name": "Fountain in Sighnaghi",
+     "author": "BRUTE",
+     "link": "https://commons.wikimedia.org/wiki/File:Fountain_in_Sighnaghi.jpg",
+     "licence": "CC BY 2.0",
+     "changes": "მხოლოდ ვუყურებდით, თამაშში მათი არცერთი ნაწილი არ არის",
+     "files": []
+    },
+    {
+     "name": "Fountain in Sighnaghi 2",
+     "author": "BRUTE",
+     "link": "https://commons.wikimedia.org/wiki/File:Fountain_in_Sighnaghi_2.jpg",
+     "licence": "CC BY 2.0",
+     "changes": "მხოლოდ ვუყურებდით, თამაშში მათი არცერთი ნაწილი არ არის",
+     "files": []
+    },
+    {
+     "name": "Sighnaghi 1, ArmAg (9)",
+     "author": "Armineaghayan",
+     "link": "https://commons.wikimedia.org/wiki/File:Sighnaghi_1,_ArmAg_(9).jpg",
+     "licence": "CC BY-SA 4.0",
+     "changes": "მხოლოდ ვუყურებდით, თამაშში მათი არცერთი ნაწილი არ არის",
+     "files": []
+    },
+    {
+     "name": "Sighnaghi, Georgia - panoramio (53)",
+     "author": "G.N.",
+     "link": "https://commons.wikimedia.org/wiki/File:Sighnaghi,_Georgia_-_panoramio_(53).jpg",
+     "licence": "CC BY-SA 3.0",
+     "changes": "მხოლოდ ვუყურებდით, თამაშში მათი არცერთი ნაწილი არ არის",
+     "files": []
+    },
+    {
+     "name": "Sighnaghi Gebäude und Straßenansichten 34",
+     "author": "Giftzwerg 88",
+     "link": "https://commons.wikimedia.org/wiki/File:Sighnaghi_Geb%C3%A4ude_und_Stra%C3%9Fenansichten_34.jpg",
+     "licence": "CC BY-SA 4.0",
+     "changes": "მხოლოდ ვუყურებდით, თამაშში მათი არცერთი ნაწილი არ არის",
+     "files": []
+    },
+    {
+     "name": "Sighnaghi Gebäude und Straßenansichten 35",
+     "author": "Giftzwerg 88",
+     "link": "https://commons.wikimedia.org/wiki/File:Sighnaghi_Geb%C3%A4ude_und_Stra%C3%9Fenansichten_35.jpg",
+     "licence": "CC BY-SA 4.0",
+     "changes": "მხოლოდ ვუყურებდით, თამაშში მათი არცერთი ნაწილი არ არის",
+     "files": []
+    },
+    {
+     "name": "Park Scene with Trio of Boys and Sculpture - Sighnaghi - Georgia (18286302176)",
+     "author": "Adam Jones from Kelowna, BC, Canada",
+     "link": "https://commons.wikimedia.org/wiki/File:Park_Scene_with_Trio_of_Boys_and_Sculpture_-_Sighnaghi_-_Georgia_(18286302176).jpg",
+     "licence": "CC BY-SA 2.0",
+     "changes": "მხოლოდ ვუყურებდით, თამაშში მათი არცერთი ნაწილი არ არის",
+     "files": []
+    },
+    {
+     "name": "Sighnaghi Gebäude und Straßenansichten 12",
+     "author": "Giftzwerg 88",
+     "link": "https://commons.wikimedia.org/wiki/File:Sighnaghi_Geb%C3%A4ude_und_Stra%C3%9Fenansichten_12.jpg",
+     "licence": "CC BY-SA 4.0",
+     "changes": "მხოლოდ ვუყურებდით, თამაშში მათი არცერთი ნაწილი არ არის",
+     "files": []
+    },
+    {
+     "name": "Sighnaghi Gebäude und Straßenansichten 13",
+     "author": "Giftzwerg 88",
+     "link": "https://commons.wikimedia.org/wiki/File:Sighnaghi_Geb%C3%A4ude_und_Stra%C3%9Fenansichten_13.jpg",
+     "licence": "CC BY-SA 4.0",
+     "changes": "მხოლოდ ვუყურებდით, თამაშში მათი არცერთი ნაწილი არ არის",
+     "files": []
+    },
+    {
+     "name": "Kakheti",
+     "author": "rugbyxm",
+     "link": "https://commons.wikimedia.org/wiki/File:Kakheti.jpg",
+     "licence": "CC BY 2.0",
+     "changes": "მხოლოდ ვუყურებდით, თამაშში მათი არცერთი ნაწილი არ არის",
+     "files": []
+    },
+    {
+     "name": "Georgia 2011 223 (5680808789)",
+     "author": "Roberto Strauss from Frankfurt am Main, Deutschland",
+     "link": "https://commons.wikimedia.org/wiki/File:Georgia_2011_223_(5680808789).jpg",
+     "licence": "CC BY 2.0",
+     "changes": "მხოლოდ ვუყურებდით, თამაშში მათი არცერთი ნაწილი არ არის",
+     "files": []
+    },
+    {
+     "name": "Georgia 2011 229 (5680810801)",
+     "author": "Roberto Strauss from Frankfurt am Main, Deutschland",
+     "link": "https://commons.wikimedia.org/wiki/File:Georgia_2011_229_(5680810801).jpg",
+     "licence": "CC BY 2.0",
+     "changes": "მხოლოდ ვუყურებდით, თამაშში მათი არცერთი ნაწილი არ არის",
+     "files": []
+    },
+    {
+     "name": "Georgia 2011 233 (5680812191)",
+     "author": "Roberto Strauss from Frankfurt am Main, Deutschland",
+     "link": "https://commons.wikimedia.org/wiki/File:Georgia_2011_233_(5680812191).jpg",
+     "licence": "CC BY 2.0",
+     "changes": "მხოლოდ ვუყურებდით, თამაშში მათი არცერთი ნაწილი არ არის",
+     "files": []
+    },
+    {
+     "name": "Georgia 2011 265 (5680833143)",
+     "author": "Roberto Strauss from Frankfurt am Main, Deutschland",
+     "link": "https://commons.wikimedia.org/wiki/File:Georgia_2011_265_(5680833143).jpg",
+     "licence": "CC BY 2.0",
+     "changes": "მხოლოდ ვუყურებდით, თამაშში მათი არცერთი ნაწილი არ არის",
+     "files": []
+    },
+    {
+     "name": "Georgia (694)",
+     "author": "Moondtic Olga from Russia",
+     "link": "https://commons.wikimedia.org/wiki/File:Georgia_(694).jpg",
+     "licence": "CC BY-SA 2.0",
+     "changes": "მხოლოდ ვუყურებდით, თამაშში მათი არცერთი ნაწილი არ არის",
+     "files": []
+    },
+    {
+     "name": "Park Scene with Trio of Men - Sighnaghi - Georgia (18344752375)",
+     "author": "Adam Jones from Kelowna, BC, Canada",
+     "link": "https://commons.wikimedia.org/wiki/File:Park_Scene_with_Trio_of_Men_-_Sighnaghi_-_Georgia_(18344752375).jpg",
+     "licence": "CC BY-SA 2.0",
+     "changes": "მხოლოდ ვუყურებდით, თამაშში მათი არცერთი ნაწილი არ არის",
+     "files": []
+    },
+    {
+     "name": "2015-05-03 Signagi",
+     "author": "Max Dawncat",
+     "link": "https://commons.wikimedia.org/wiki/File:2015-05-03_Signagi.jpg",
+     "licence": "CC BY 2.0",
+     "changes": "მხოლოდ ვუყურებდით, თამაშში მათი არცერთი ნაწილი არ არის",
+     "files": []
+    },
+    {
+     "name": "Sighnaghi (29134574930)",
+     "author": "Alexey from Ekaterinburg, Russia",
+     "link": "https://commons.wikimedia.org/wiki/File:Sighnaghi_(29134574930).jpg",
+     "licence": "CC BY 2.0",
+     "changes": "მხოლოდ ვუყურებდით, თამაშში მათი არცერთი ნაწილი არ არის",
+     "files": []
+    },
+    {
+     "name": "MONOUMENT TO WW2 FALLEN SOLDIERS.SIGHNAGHI.אנדרטה לנופלי מלחמת העולם ה2.סיר'נאר'י",
+     "author": "Avisadehh",
+     "link": "https://commons.wikimedia.org/wiki/File:MONOUMENT_TO_WW2_FALLEN_SOLDIERS.SIGHNAGHI.%D7%90%D7%A0%D7%93%D7%A8%D7%98%D7%94_%D7%9C%D7%A0%D7%95%D7%A4%D7%9C%D7%99_%D7%9E%D7%9C%D7%97%D7%9E%D7%AA_%D7%94%D7%A2%D7%95%D7%9C%D7%9D_%D7%942.%D7%A1%D7%99%D7%A8%27%D7%A0%D7%90%D7%A8%27%D7%99.jpg",
+     "licence": "CC0",
+     "changes": "მხოლოდ ვუყურებდით, თამაშში მათი არცერთი ნაწილი არ არის",
+     "files": []
+    },
+    {
+     "name": "Roofs of Sighnaghi",
+     "author": "Wowan1978",
+     "link": "https://commons.wikimedia.org/wiki/File:Roofs_of_Sighnaghi.jpg",
+     "licence": "CC BY-SA 4.0",
+     "changes": "მხოლოდ ვუყურებდით, თამაშში მათი არცერთი ნაწილი არ არის",
+     "files": []
+    },
+    {
+     "name": "Sighnaghi (9460987268)",
+     "author": "Andrzej Wójtowicz from Poznań, Poland",
+     "link": "https://commons.wikimedia.org/wiki/File:Sighnaghi_(9460987268).jpg",
+     "licence": "CC BY-SA 2.0",
+     "changes": "მხოლოდ ვუყურებდით, თამაშში მათი არცერთი ნაწილი არ არის",
+     "files": []
+    },
+    {
+     "name": "Sighnaghi view (13270563755)",
+     "author": "Roberto Strauss from Frankfurt am Main, Deutschland",
+     "link": "https://commons.wikimedia.org/wiki/File:Sighnaghi_view_(13270563755).jpg",
+     "licence": "CC BY-SA 2.0",
+     "changes": "მხოლოდ ვუყურებდით, თამაშში მათი არცერთი ნაწილი არ არის",
+     "files": []
+    },
+    {
+     "name": "Sighnaghi Gebäude und Straßenansichten 06",
+     "author": "Giftzwerg 88",
+     "link": "https://commons.wikimedia.org/wiki/File:Sighnaghi_Geb%C3%A4ude_und_Stra%C3%9Fenansichten_06.jpg",
+     "licence": "CC BY-SA 4.0",
+     "changes": "მხოლოდ ვუყურებდით, თამაშში მათი არცერთი ნაწილი არ არის",
+     "files": []
+    },
+    {
+     "name": "Sighnaghi Gebäude und Straßenansichten 20",
+     "author": "Giftzwerg 88",
+     "link": "https://commons.wikimedia.org/wiki/File:Sighnaghi_Geb%C3%A4ude_und_Stra%C3%9Fenansichten_20.jpg",
+     "licence": "CC BY-SA 4.0",
+     "changes": "მხოლოდ ვუყურებდით, თამაშში მათი არცერთი ნაწილი არ არის",
+     "files": []
+    },
+    {
+     "name": "Sighnaghi 2023-08-10-1",
+     "author": "Alexey Komarov",
+     "link": "https://commons.wikimedia.org/wiki/File:Sighnaghi_2023-08-10-1.jpg",
+     "licence": "CC BY-SA 4.0",
+     "changes": "მხოლოდ ვუყურებდით, თამაშში მათი არცერთი ნაწილი არ არის",
+     "files": []
+    },
+    {
+     "name": "Signagi",
+     "author": "mischvalente",
+     "link": "https://commons.wikimedia.org/wiki/File:Signagi.jpg",
+     "licence": "CC BY 2.0",
+     "changes": "მხოლოდ ვუყურებდით, თამაშში მათი არცერთი ნაწილი არ არის",
+     "files": []
+    },
+    {
+     "name": "Signagi, Georgia",
+     "author": "Gorod - SKY",
+     "link": "https://commons.wikimedia.org/wiki/File:Signagi,_Georgia.jpg",
+     "licence": "CC BY 2.0",
+     "changes": "მხოლოდ ვუყურებდით, თამაშში მათი არცერთი ნაწილი არ არის",
+     "files": []
+    },
+    {
+     "name": "Sighnaghi-14-Kriegerdenkmal-2019-gje",
+     "author": "Gerd Eichmann",
+     "link": "https://commons.wikimedia.org/wiki/File:Sighnaghi-14-Kriegerdenkmal-2019-gje.jpg",
+     "licence": "CC BY-SA 4.0",
+     "changes": "მხოლოდ ვუყურებდით, თამაშში მათი არცერთი ნაწილი არ არის",
+     "files": []
+    },
+    {
+     "name": "Bodbiskhevi - Iberia Street",
+     "author": "Jelger Groeneveld",
+     "link": "https://commons.wikimedia.org/wiki/File:Bodbiskhevi_-_Iberia_Street.jpg",
+     "licence": "CC BY 4.0",
+     "changes": "მხოლოდ ვუყურებდით, თამაშში მათი არცერთი ნაწილი არ არის",
+     "files": []
+    },
+    {
+     "name": "Mirian Mepe Street, Jugaani",
+     "author": "Jelger Groeneveld",
+     "link": "https://commons.wikimedia.org/wiki/File:Mirian_Mepe_Street,_Jugaani.jpg",
+     "licence": "CC BY 4.0",
+     "changes": "მხოლოდ ვუყურებდით, თამაშში მათი არცერთი ნაწილი არ არის",
+     "files": []
+    },
+    {
+     "name": "Khirsa church",
+     "author": "Jaba1977",
+     "link": "https://commons.wikimedia.org/wiki/File:Khirsa_church.jpg",
+     "licence": "CC BY-SA 4.0",
+     "changes": "მხოლოდ ვუყურებდით, თამაშში მათი არცერთი ნაწილი არ არის",
+     "files": []
+    },
+    {
+     "name": "Facade of Khirsa",
+     "author": "Jaba1977",
+     "link": "https://commons.wikimedia.org/wiki/File:Facade_of_Khirsa.jpg",
+     "licence": "CC BY-SA 4.0",
+     "changes": "მხოლოდ ვუყურებდით, თამაშში მათი არცერთი ნაწილი არ არის",
+     "files": []
+    },
+    {
+     "name": "Tibaani, Lilac street",
+     "author": "Jelger Groeneveld",
+     "link": "https://commons.wikimedia.org/wiki/File:Tibaani,_Lilac_street.jpg",
+     "licence": "CC BY 4.0",
+     "changes": "მხოლოდ ვუყურებდით, თამაშში მათი არცერთი ნაწილი არ არის",
+     "files": []
+    },
+    {
+     "name": "Khirsa Monastery in Tibaani",
+     "author": "Jelger Groeneveld",
+     "link": "https://commons.wikimedia.org/wiki/File:Khirsa_Monastery_in_Tibaani.jpg",
+     "licence": "CC BY 4.0",
+     "changes": "მხოლოდ ვუყურებდით, თამაშში მათი არცერთი ნაწილი არ არის",
+     "files": []
+    },
+    {
+     "name": "Tibaani",
+     "author": "Jelger Groeneveld",
+     "link": "https://commons.wikimedia.org/wiki/File:Tibaani.jpg",
+     "licence": "CC BY 4.0",
+     "changes": "მხოლოდ ვუყურებდით, თამაშში მათი არცერთი ნაწილი არ არის",
+     "files": []
+    },
+    {
+     "name": "Kvemo Magharo",
+     "author": "Jelger Groeneveld",
+     "link": "https://commons.wikimedia.org/wiki/File:Kvemo_Magharo.jpg",
+     "licence": "CC BY 4.0",
+     "changes": "მხოლოდ ვუყურებდით, თამაშში მათი არცერთი ნაწილი არ არის",
+     "files": []
+    },
+    {
+     "name": "Sh41 through Iliatsminda",
+     "author": "Jelger Groeneveld",
+     "link": "https://commons.wikimedia.org/wiki/File:Sh41_through_Iliatsminda.jpg",
+     "licence": "CC BY 4.0",
+     "changes": "მხოლოდ ვუყურებდით, თამაშში მათი არცერთი ნაწილი არ არის",
+     "files": []
+    },
+    {
+     "name": "House of Culture in Dzveli Anaga",
+     "author": "Jelger Groeneveld",
+     "link": "https://commons.wikimedia.org/wiki/File:House_of_Culture_in_Dzveli_Anaga.jpg",
+     "licence": "CC BY 4.0",
+     "changes": "მხოლოდ ვუყურებდით, თამაშში მათი არცერთი ნაწილი არ არის",
+     "files": []
+    },
+    {
+     "name": "Memorial of Great Patriotic War in Dzveli Anaga",
+     "author": "Jelger Groeneveld",
+     "link": "https://commons.wikimedia.org/wiki/File:Memorial_of_Great_Patriotic_War_in_Dzveli_Anaga.jpg",
+     "licence": "CC BY 4.0",
+     "changes": "მხოლოდ ვუყურებდით, თამაშში მათი არცერთი ნაწილი არ არის",
+     "files": []
+    },
+    {
+     "name": "Cemetery Church of St. George, Sighnaghi 2023-08-10-2",
+     "author": "Alexey Komarov",
+     "link": "https://commons.wikimedia.org/wiki/File:Cemetery_Church_of_St._George,_Sighnaghi_2023-08-10-2.jpg",
+     "licence": "CC BY-SA 4.0",
+     "changes": "მხოლოდ ვუყურებდით, თამაშში მათი არცერთი ნაწილი არ არის",
+     "files": []
+    },
+    {
+     "name": "Cemetery Church of St. George, Sighnaghi 2023-08-10-1",
+     "author": "Alexey Komarov",
+     "link": "https://commons.wikimedia.org/wiki/File:Cemetery_Church_of_St._George,_Sighnaghi_2023-08-10-1.jpg",
+     "licence": "CC BY-SA 4.0",
+     "changes": "მხოლოდ ვუყურებდით, თამაშში მათი არცერთი ნაწილი არ არის",
+     "files": []
+    },
+    {
+     "name": "სიღნაღის ციხე-გალავნის ერთ-ერთი კოშკი",
+     "author": "Natia an",
+     "link": "https://commons.wikimedia.org/wiki/File:%E1%83%A1%E1%83%98%E1%83%A6%E1%83%9C%E1%83%90%E1%83%A6%E1%83%98%E1%83%A1_%E1%83%AA%E1%83%98%E1%83%AE%E1%83%94-%E1%83%92%E1%83%90%E1%83%9A%E1%83%90%E1%83%95%E1%83%9C%E1%83%98%E1%83%A1_%E1%83%94%E1%83%A0%E1%83%97-%E1%83%94%E1%83%A0%E1%83%97%E1%83%98_%E1%83%99%E1%83%9D%E1%83%A8%E1%83%99%E1%83%98.jpg",
+     "licence": "CC BY-SA 4.0",
+     "changes": "მხოლოდ ვუყურებდით, თამაშში მათი არცერთი ნაწილი არ არის",
+     "files": []
+    },
+    {
+     "name": "Vakiri (2)",
+     "author": "Jelger Groeneveld",
+     "link": "https://commons.wikimedia.org/wiki/File:Vakiri_(2).jpg",
+     "licence": "CC BY 4.0",
+     "changes": "მხოლოდ ვუყურებდით, თამაშში მათი არცერთი ნაწილი არ არის",
+     "files": []
+    },
+    {
+     "name": "Vakiri (1)",
+     "author": "Jelger Groeneveld",
+     "link": "https://commons.wikimedia.org/wiki/File:Vakiri_(1).jpg",
+     "licence": "CC BY 4.0",
+     "changes": "მხოლოდ ვუყურებდით, თამაშში მათი არცერთი ნაწილი არ არის",
+     "files": []
+    },
+    {
+     "name": "Highway Sh175 Signagi - Tsnori",
+     "author": "Jelger Groeneveld",
+     "link": "https://commons.wikimedia.org/wiki/File:Highway_Sh175_Signagi_-_Tsnori.jpg",
+     "licence": "CC BY 4.0",
+     "changes": "მხოლოდ ვუყურებდით, თამაშში მათი არცერთი ნაწილი არ არის",
+     "files": []
+    },
+    {
+     "name": "Main road through Nukriani",
+     "author": "Jelger Groeneveld",
+     "link": "https://commons.wikimedia.org/wiki/File:Main_road_through_Nukriani.jpg",
+     "licence": "CC BY 2.0",
+     "changes": "მხოლოდ ვუყურებდით, თამაშში მათი არცერთი ნაწილი არ არის",
+     "files": []
+    },
+    {
+     "name": "Trinity church in Zemo Magharo",
+     "author": "Jelger Groeneveld",
+     "link": "https://commons.wikimedia.org/wiki/File:Trinity_church_in_Zemo_Magharo.jpg",
+     "licence": "CC BY 4.0",
+     "changes": "მხოლოდ ვუყურებდით, თამაშში მათი არცერთი ნაწილი არ არის",
+     "files": []
+    },
+    {
+     "name": "Sh41 through Kvemo Magharo (1)",
+     "author": "Jelger Groeneveld",
+     "link": "https://commons.wikimedia.org/wiki/File:Sh41_through_Kvemo_Magharo_(1).jpg",
+     "licence": "CC BY 4.0",
+     "changes": "მხოლოდ ვუყურებდით, თამაშში მათი არცერთი ნაწილი არ არის",
+     "files": []
+    },
+    {
+     "name": "Kvemo Bodbe",
+     "author": "Jelger Groeneveld",
+     "link": "https://commons.wikimedia.org/wiki/File:Kvemo_Bodbe.jpg",
+     "licence": "CC BY 4.0",
+     "changes": "მხოლოდ ვუყურებდით, თამაშში მათი არცერთი ნაწილი არ არის",
+     "files": []
+    },
+    {
+     "name": "Entrance to Kvemo Bodbe and Jebiri Spring",
+     "author": "Jelger Groeneveld",
+     "link": "https://commons.wikimedia.org/wiki/File:Entrance_to_Kvemo_Bodbe_and_Jebiri_Spring.jpg",
+     "licence": "CC BY 4.0",
+     "changes": "მხოლოდ ვუყურებდით, თამაშში მათი არცერთი ნაწილი არ არის",
+     "files": []
+    },
+    {
+     "name": "Dzelitskhoveli Church, Jugaani",
+     "author": "Jelger Groeneveld",
+     "link": "https://commons.wikimedia.org/wiki/File:Dzelitskhoveli_Church,_Jugaani.jpg",
+     "licence": "CC BY 4.0",
+     "changes": "მხოლოდ ვუყურებდით, თამაშში მათი არცერთი ნაწილი არ არის",
+     "files": []
+    },
+    {
+     "name": "Jugaani",
+     "author": "Jelger Groeneveld",
+     "link": "https://commons.wikimedia.org/wiki/File:Jugaani.jpg",
+     "licence": "CC BY 4.0",
+     "changes": "მხოლოდ ვუყურებდით, თამაშში მათი არცერთი ნაწილი არ არის",
+     "files": []
+    },
+    {
+     "name": "Sighnaghi (2)",
+     "author": "Monika from Sochaczew near Warsaw, Poland",
+     "link": "https://commons.wikimedia.org/wiki/File:Sighnaghi_(2).jpg",
+     "licence": "CC BY 2.0",
+     "changes": "მხოლოდ ვუყურებდით, თამაშში მათი არცერთი ნაწილი არ არის",
+     "files": []
+    },
+    {
+     "name": "Sighnaghi (სიღნაღი) (12)",
+     "author": "Lidia Ilona",
+     "link": "https://commons.wikimedia.org/wiki/File:Sighnaghi_(%E1%83%A1%E1%83%98%E1%83%A6%E1%83%9C%E1%83%90%E1%83%A6%E1%83%98)_(12).jpg",
+     "licence": "CC BY 2.0",
+     "changes": "მხოლოდ ვუყურებდით, თამაშში მათი არცერთი ნაწილი არ არის",
+     "files": []
+    },
+    {
+     "name": "A street in Sighnaghi",
+     "author": "BRUTE",
+     "link": "https://commons.wikimedia.org/wiki/File:A_street_in_Sighnaghi.jpg",
+     "licence": "CC BY 2.0",
+     "changes": "მხოლოდ ვუყურებდით, თამაშში მათი არცერთი ნაწილი არ არის",
+     "files": []
+    },
+    {
+     "name": "Sighnaghi - ulica",
+     "author": "Raf24~commonswiki",
+     "link": "https://commons.wikimedia.org/wiki/File:Sighnaghi_-_ulica.jpg",
+     "licence": "CC BY-SA 4.0",
+     "changes": "მხოლოდ ვუყურებდით, თამაშში მათი არცერთი ნაწილი არ არის",
+     "files": []
+    },
+    {
+     "name": "A street in Sighnaghi 2023-08-09-2",
+     "author": "Alexey Komarov",
+     "link": "https://commons.wikimedia.org/wiki/File:A_street_in_Sighnaghi_2023-08-09-2.jpg",
+     "licence": "CC BY-SA 4.0",
+     "changes": "მხოლოდ ვუყურებდით, თამაშში მათი არცერთი ნაწილი არ არის",
+     "files": []
+    },
+    {
+     "name": "Sighnaghi by Ninukala",
+     "author": "Nino Ozbetelashvili from Georgia",
+     "link": "https://commons.wikimedia.org/wiki/File:Sighnaghi_by_Ninukala.jpg",
+     "licence": "CC BY 2.0",
+     "changes": "მხოლოდ ვუყურებდით, თამაშში მათი არცერთი ნაწილი არ არის",
+     "files": []
+    },
+    {
+     "name": "Sighnaghi Gebäude und Straßenansichten 29",
+     "author": "Giftzwerg 88",
+     "link": "https://commons.wikimedia.org/wiki/File:Sighnaghi_Geb%C3%A4ude_und_Stra%C3%9Fenansichten_29.jpg",
+     "licence": "CC BY-SA 4.0",
+     "changes": "მხოლოდ ვუყურებდით, თამაშში მათი არცერთი ნაწილი არ არის",
+     "files": []
+    },
+    {
+     "name": "Sighnaghi, 9 April street 2023-08-09-3",
+     "author": "Alexey Komarov",
+     "link": "https://commons.wikimedia.org/wiki/File:Sighnaghi,_9_April_street_2023-08-09-3.jpg",
+     "licence": "CC BY-SA 4.0",
+     "changes": "მხოლოდ ვუყურებდით, თამაშში მათი არცერთი ნაწილი არ არის",
+     "files": []
+    },
+    {
+     "name": "Streets of Sighnaghi 2023-08-09-3",
+     "author": "Alexey Komarov",
+     "link": "https://commons.wikimedia.org/wiki/File:Streets_of_Sighnaghi_2023-08-09-3.jpg",
+     "licence": "CC BY-SA 4.0",
+     "changes": "მხოლოდ ვუყურებდით, თამაშში მათი არცერთი ნაწილი არ არის",
+     "files": []
+    },
+    {
+     "name": "Kloster Bodbe 02",
+     "author": "Giftzwerg 88",
+     "link": "https://commons.wikimedia.org/wiki/File:Kloster_Bodbe_02.jpg",
+     "licence": "CC BY-SA 4.0",
+     "changes": "მხოლოდ ვუყურებდით, თამაშში მათი არცერთი ნაწილი არ არის",
+     "files": []
+    },
+    {
+     "name": "Kloster Bodbe 12",
+     "author": "Giftzwerg 88",
+     "link": "https://commons.wikimedia.org/wiki/File:Kloster_Bodbe_12.jpg",
+     "licence": "CC BY-SA 4.0",
+     "changes": "მხოლოდ ვუყურებდით, თამაშში მათი არცერთი ნაწილი არ არის",
+     "files": []
+    },
+    {
+     "name": "Sighnaghi, Georgia - panoramio (4)",
+     "author": "Daibo Taku",
+     "link": "https://commons.wikimedia.org/wiki/File:Sighnaghi,_Georgia_-_panoramio_(4).jpg",
+     "licence": "CC BY 3.0",
+     "changes": "მხოლოდ ვუყურებდით, თამაშში მათი არცერთი ნაწილი არ არის",
+     "files": []
+    },
+    {
+     "name": "Kloster Bodbe 30",
+     "author": "Giftzwerg 88",
+     "link": "https://commons.wikimedia.org/wiki/File:Kloster_Bodbe_30.jpg",
+     "licence": "CC BY-SA 4.0",
+     "changes": "მხოლოდ ვუყურებდით, თამაშში მათი არცერთი ნაწილი არ არის",
+     "files": []
+    },
+    {
+     "name": "View of Sighnaghi 01",
+     "author": "Bernard Gagnon",
+     "link": "https://commons.wikimedia.org/wiki/File:View_of_Sighnaghi_01.jpg",
+     "licence": "CC BY 4.0",
+     "changes": "მხოლოდ ვუყურებდით, თამაშში მათი არცერთი ნაწილი არ არის",
+     "files": []
+    },
+    {
+     "name": "Sighnaghi (სიღნაღი) (3)",
+     "author": "Lidia Ilona",
+     "link": "https://commons.wikimedia.org/wiki/File:Sighnaghi_(%E1%83%A1%E1%83%98%E1%83%A6%E1%83%9C%E1%83%90%E1%83%A6%E1%83%98)_(3).jpg",
+     "licence": "CC BY 2.0",
+     "changes": "მხოლოდ ვუყურებდით, თამაშში მათი არცერთი ნაწილი არ არის",
+     "files": []
+    },
+    {
+     "name": "Sighnaghi (სიღნაღი) (10)",
+     "author": "Lidia Ilona",
+     "link": "https://commons.wikimedia.org/wiki/File:Sighnaghi_(%E1%83%A1%E1%83%98%E1%83%A6%E1%83%9C%E1%83%90%E1%83%A6%E1%83%98)_(10).jpg",
+     "licence": "CC BY 2.0",
+     "changes": "მხოლოდ ვუყურებდით, თამაშში მათი არცერთი ნაწილი არ არის",
+     "files": []
+    },
+    {
+     "name": "Sighnaghi 1, ArmAg (24)",
+     "author": "Armineaghayan",
+     "link": "https://commons.wikimedia.org/wiki/File:Sighnaghi_1,_ArmAg_(24).jpg",
+     "licence": "CC BY-SA 4.0",
+     "changes": "მხოლოდ ვუყურებდით, თამაშში მათი არცერთი ნაწილი არ არის",
+     "files": []
+    },
+    {
+     "name": "Sighnaghi Gebäude und Straßenansichten 09",
+     "author": "Giftzwerg 88",
+     "link": "https://commons.wikimedia.org/wiki/File:Sighnaghi_Geb%C3%A4ude_und_Stra%C3%9Fenansichten_09.jpg",
+     "licence": "CC BY-SA 4.0",
+     "changes": "მხოლოდ ვუყურებდით, თამაშში მათი არცერთი ნაწილი არ არის",
+     "files": []
+    },
+    {
+     "name": "Sighnaghi Gebäude und Straßenansichten 26",
+     "author": "Giftzwerg 88",
+     "link": "https://commons.wikimedia.org/wiki/File:Sighnaghi_Geb%C3%A4ude_und_Stra%C3%9Fenansichten_26.jpg",
+     "licence": "CC BY-SA 4.0",
+     "changes": "მხოლოდ ვუყურებდით, თამაშში მათი არცერთი ნაწილი არ არის",
+     "files": []
+    },
+    {
+     "name": "IOANE NATLISMCEMLIS EKLESIA",
+     "author": "Tamar Vardiashvili",
+     "link": "https://commons.wikimedia.org/wiki/File:IOANE_NATLISMCEMLIS_EKLESIA.jpg",
+     "licence": "CC BY-SA 4.0",
+     "changes": "მხოლოდ ვუყურებდით, თამაშში მათი არცერთი ნაწილი არ არის",
+     "files": []
+    },
+    {
+     "name": "St. Nicholas Church in Bodbiskhevi (Georgia)",
+     "author": "Jelger Groeneveld",
+     "link": "https://commons.wikimedia.org/wiki/File:St._Nicholas_Church_in_Bodbiskhevi_(Georgia).jpg",
+     "licence": "CC BY 4.0",
+     "changes": "მხოლოდ ვუყურებდით, თამაშში მათი არცერთი ნაწილი არ არის",
+     "files": []
+    },
+    {
+     "name": "St. Mary Church (with apse) in Bodbiskhevi (Georgia)",
+     "author": "Jelger Groeneveld",
+     "link": "https://commons.wikimedia.org/wiki/File:St._Mary_Church_(with_apse)_in_Bodbiskhevi_(Georgia).jpg",
+     "licence": "CC BY 4.0",
+     "changes": "მხოლოდ ვუყურებდით, თამაშში მათი არცერთი ნაწილი არ არის",
+     "files": []
+    },
+    {
+     "name": "St. Mary Church in Bodbiskhevi (Georgia)",
+     "author": "Jelger Groeneveld",
+     "link": "https://commons.wikimedia.org/wiki/File:St._Mary_Church_in_Bodbiskhevi_(Georgia).jpg",
+     "licence": "CC BY 4.0",
+     "changes": "მხოლოდ ვუყურებდით, თამაშში მათი არცერთი ნაწილი არ არის",
+     "files": []
+    },
+    {
+     "name": "Ascension Church in Bodbiskhevi",
+     "author": "Jelger Groeneveld",
+     "link": "https://commons.wikimedia.org/wiki/File:Ascension_Church_in_Bodbiskhevi.jpg",
+     "licence": "CC BY 4.0",
+     "changes": "მხოლოდ ვუყურებდით, თამაშში მათი არცერთი ნაწილი არ არის",
+     "files": []
+    }
+   ]
+  }
+ ]
+}
